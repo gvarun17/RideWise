@@ -1,0 +1,154 @@
+openapi: 3.1.0
+info:
+  title: RideWise API
+  version: 0.1.0
+  description: Chat-based two-wheeler buying assistant. Planning spec; updated as endpoints are built.
+servers:
+  - url: http://localhost:8000
+paths:
+  /healthz:
+    get:
+      summary: Liveness
+      responses:
+        "200": { description: OK, content: { application/json: { schema: { type: object, properties: { status: { type: string, example: ok } } } } } }
+  /readyz:
+    get:
+      summary: Readiness (database reachable, live index present)
+      responses:
+        "200": { description: Ready }
+        "503": { description: Not ready }
+  /v1/chat:
+    post:
+      summary: Send a message; response streams as Server-Sent Events
+      parameters:
+        - in: header
+          name: X-Dealer-Key
+          required: false
+          schema: { type: string }
+          description: Present in dealer mode; resolves the tenant.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ChatRequest" }
+      responses:
+        "200":
+          description: SSE stream of events token, citation, card, done
+          content: { text/event-stream: { schema: { type: string } } }
+        "400": { $ref: "#/components/responses/Error" }
+        "429": { $ref: "#/components/responses/Error" }
+  /v1/models:
+    get:
+      summary: List or filter catalogue models
+      parameters:
+        - { in: query, name: segment, schema: { type: string } }
+        - { in: query, name: fuel, schema: { type: string, enum: [petrol, electric] } }
+        - { in: query, name: max_price, schema: { type: integer } }
+        - { in: query, name: city, schema: { type: string } }
+      responses:
+        "200": { description: Models, content: { application/json: { schema: { type: array, items: { $ref: "#/components/schemas/Model" } } } } }
+  /v1/models/{id}:
+    get:
+      summary: Model detail with prices and sources
+      parameters: [{ in: path, name: id, required: true, schema: { type: string } }]
+      responses:
+        "200": { description: Model, content: { application/json: { schema: { $ref: "#/components/schemas/Model" } } } }
+        "404": { $ref: "#/components/responses/Error" }
+  /v1/calc/on-road:
+    get:
+      summary: On-road price breakdown
+      parameters:
+        - { in: query, name: model_id, required: true, schema: { type: string } }
+        - { in: query, name: city, required: true, schema: { type: string } }
+      responses:
+        "200": { description: Breakdown, content: { application/json: { schema: { $ref: "#/components/schemas/OnRoad" } } } }
+  /v1/leads:
+    post:
+      summary: Create a test-ride lead (dealer mode only, consent required)
+      parameters: [{ in: header, name: X-Dealer-Key, required: true, schema: { type: string } }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/LeadRequest" }
+      responses:
+        "201": { description: Created }
+        "400": { $ref: "#/components/responses/Error" }
+  /v1/feedback:
+    post:
+      summary: Rate an answer or report wrong information
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [session_id, message_id, rating]
+              properties:
+                session_id: { type: string }
+                message_id: { type: string }
+                rating: { type: integer, enum: [-1, 1] }
+                comment: { type: string, maxLength: 1000 }
+      responses:
+        "202": { description: Accepted }
+components:
+  schemas:
+    ChatRequest:
+      type: object
+      required: [session_id, message]
+      properties:
+        session_id: { type: string }
+        message: { type: string, maxLength: 2000 }
+        city: { type: string, enum: [pune, hyderabad] }
+    Citation:
+      type: object
+      properties:
+        n: { type: integer }
+        document_id: { type: string }
+        title: { type: string }
+        page: { type: integer }
+        uri: { type: string }
+    Model:
+      type: object
+      properties:
+        id: { type: string }
+        brand: { type: string }
+        name: { type: string }
+        segment: { type: string }
+        fuel: { type: string }
+        engine_cc: { type: integer }
+        prices: { type: array, items: { type: object, properties: { city: { type: string }, ex_showroom_inr: { type: integer }, valid_from: { type: string, format: date } } } }
+    OnRoad:
+      type: object
+      properties:
+        model_id: { type: string }
+        city: { type: string }
+        ex_showroom_inr: { type: integer }
+        road_tax_inr: { type: integer }
+        registration_inr: { type: integer }
+        insurance_inr: { type: integer }
+        other_inr: { type: integer }
+        total_inr: { type: integer }
+        prices_as_of: { type: string, format: date }
+        citations: { type: array, items: { $ref: "#/components/schemas/Citation" } }
+    LeadRequest:
+      type: object
+      required: [model_id, name, phone, consent]
+      properties:
+        model_id: { type: string }
+        name: { type: string }
+        phone: { type: string }
+        consent: { type: boolean, const: true }
+    Error:
+      type: object
+      properties:
+        error:
+          type: object
+          properties:
+            code: { type: string }
+            message: { type: string }
+            request_id: { type: string }
+  responses:
+    Error:
+      description: Error
+      content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } }
