@@ -1,0 +1,63 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [dev, main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint-type-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: ridewise
+          POSTGRES_PASSWORD: ridewise
+          POSTGRES_DB: ridewise
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U ridewise"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+
+    env:
+      DATABASE_URL: postgresql://ridewise:ridewise@localhost:5432/ridewise
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install dependencies (lockfile must be up to date)
+        run: uv sync --locked
+
+      - name: Ruff lint
+        run: uv run ruff check .
+
+      - name: Ruff format check
+        run: uv run ruff format --check .
+
+      - name: Mypy
+        run: uv run mypy api ingest scripts tests
+
+      - name: Check pgvector is available
+        run: |
+          uv run python -c "import os, psycopg; c = psycopg.connect(os.environ['DATABASE_URL']); c.execute('create extension if not exists vector'); print('pgvector', c.execute(\"select extversion from pg_extension where extname='vector'\").fetchone()[0])"
+
+      - name: Pytest
+        run: uv run pytest -q

@@ -11,6 +11,52 @@ RideWise is a **learning project**. It is built in phases so that each phase tea
 4. [Developer onboarding](docs/09-user-and-developer-docs/developer-onboarding.md)
 5. GitHub issues, starting with issue 1
 
+## Local setup
+
+**Prerequisites:** Docker Desktop, Git, [`uv`](https://docs.astral.sh/uv/) (`brew install uv`; it installs Python 3.12).
+
+```bash
+git clone https://github.com/gvarun17/RideWise.git && cd RideWise
+git checkout dev
+cp .env.example .env
+docker compose up -d          # Postgres 16 + pgvector on localhost:5432
+uv sync
+```
+
+**Run the API**
+```bash
+uv run uvicorn api.main:app --reload
+curl localhost:8000/healthz   # {"status":"ok"}
+```
+
+**Test, lint, type-check** (the same checks CI runs on every PR)
+```bash
+uv run pytest
+uv run ruff check . && uv run ruff format --check .
+uv run mypy api ingest scripts tests
+```
+
+## CI
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on every pull request and on pushes to `dev` and `main`: `uv sync --locked`, ruff lint and format check, mypy, a pgvector availability check against a Postgres service container, and pytest.
+
+## Folders
+| Folder | Holds |
+|---|---|
+| `api/` | FastAPI app |
+| `ingest/` | Extractors, schemas, chunkers, connectors |
+| `retrieval/` | Search, fusion, rerank |
+| `agent/` | LangGraph agent, tools, prompts |
+| `mcp_server/` | MCP server |
+| `ui/` | Streamlit app |
+| `eval/` | Golden sets and eval harnesses |
+| `pipelines/` | Prefect flows |
+| `training/` | Fine-tuning scripts |
+| `scripts/` | One-off and data scripts |
+| `infra/` | Docker, Helm, Terraform |
+| `data/` | Seed data in Git; raw documents via DVC only |
+| `notes/` | Phase write-ups |
+| `tests/` | Tests |
+
 ## Documentation
 All project docs are in [`docs/`](docs/README.md).
 
