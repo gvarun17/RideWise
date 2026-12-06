@@ -4,7 +4,7 @@ Every document or dataset must have a row here **before** it enters the corpus. 
 
 ## Rules
 - Only documents published for public download by the manufacturer or a government body, used for personal learning.
-- No automated scraping. Download by hand; record the page you got it from.
+- No crawling or scraping. Download by hand, or with `uv run python -m scripts.corpus download`, which fetches only the exact official URLs listed in the manifest ([ADR 0011](../03-technical/adr/0011-scripted-download-of-listed-pdfs.md)).
 - Raw files go to the private DVC remote, never into this public repo.
 - Respect each site's terms; if terms forbid reuse, do not use it.
 - Reviews: write your own or generate synthetic ones; label them as such.
