@@ -1,0 +1,134 @@
+# Ten worked on-road examples from real 2026 dealer breakups, used to test the
+# on-road calculator (#31). Inputs are self-contained (no catalogue lookup).
+#
+# expected_road_tax_inr is computed from data/seed/rto_rules.toml and must match exactly.
+# observed_* values are copied from the source page; the calculator should land within
+# tolerance of observed_rto_inr using the state's typical fees (and cess where it applies).
+
+[[examples]]
+id = "W01"
+city = "pune"
+model = "Hero Splendor Plus, Drum Brake - OBD 2B"
+fuel = "petrol"
+engine_cc = 97.2
+ex_showroom_inr = 79058
+expected_road_tax_inr = 7906      # 10% slab (<100 cc)
+observed_rto_inr = 9406
+observed_insurance_inr = 7518
+source_url = "https://www.bikewale.com/hero-bikes/splendor-plus/price-in-pune/"
+retrieved_on = 2026-12-06
+
+[[examples]]
+id = "W02"
+city = "pune"
+model = "Honda Shine 125, Drum"
+fuel = "petrol"
+engine_cc = 123.94
+ex_showroom_inr = 84429
+expected_road_tax_inr = 9287      # 11% slab (100-299 cc)
+observed_rto_inr = 10787
+observed_insurance_inr = 7507
+source_url = "https://www.bikewale.com/honda-bikes/shine/price-in-pune/"
+retrieved_on = 2026-12-06
+
+[[examples]]
+id = "W03"
+city = "pune"
+model = "Honda Unicorn, Standard"
+fuel = "petrol"
+engine_cc = 162.71
+ex_showroom_inr = 115554
+expected_road_tax_inr = 12711     # 11% slab
+observed_rto_inr = 14211
+observed_insurance_inr = 12049
+source_url = "https://www.bikewale.com/honda-bikes/unicorn/price-in-pune/"
+retrieved_on = 2026-12-06
+
+[[examples]]
+id = "W04"
+city = "pune"
+model = "Honda H'ness CB350, STD"
+fuel = "petrol"
+engine_cc = 348.36
+ex_showroom_inr = 195200
+expected_road_tax_inr = 23424     # 12% slab (300 cc and above)
+observed_rto_inr = 24924
+observed_insurance_inr = 12857
+source_url = "https://www.bikewale.com/honda-bikes/hness-cb350/price-in-pune/"
+retrieved_on = 2026-12-06
+
+[[examples]]
+id = "W05"
+city = "pune"
+model = "Ather 450X, Mono - 2.9 kWh"
+fuel = "electric"
+ex_showroom_inr = 152257
+expected_road_tax_inr = 0         # EV exempt (Maharashtra EV Policy 2025)
+observed_rto_inr = 270
+observed_insurance_inr = 7568
+source_url = "https://www.bikewale.com/ather-bikes/450x/price-in-pune/"
+retrieved_on = 2026-10-05
+
+[[examples]]
+id = "W06"
+city = "hyderabad"
+model = "Hero Glamour, Drum Brake - OBD 2B"
+fuel = "petrol"
+engine_cc = 124.7
+ex_showroom_inr = 84403
+expected_road_tax_inr = 10128     # 12% slab (50,000-1,00,000)
+observed_rto_inr = 11628          # cess 2,000 shown as a separate line on this page
+observed_insurance_inr = 7130
+source_url = "https://www.bikewale.com/hero-bikes/glamour/price-in-hyderabad/"
+retrieved_on = 2026-10-21
+
+[[examples]]
+id = "W07"
+city = "hyderabad"
+model = "Honda Unicorn, Standard"
+fuel = "petrol"
+engine_cc = 162.71
+ex_showroom_inr = 114545
+expected_road_tax_inr = 17182     # 15% slab (1,00,001-2,00,000)
+observed_rto_inr = 20655
+observed_insurance_inr = 12436
+source_url = "https://www.bikewale.com/honda-bikes/unicorn/price-in-hyderabad/"
+retrieved_on = 2026-10-21
+
+[[examples]]
+id = "W08"
+city = "hyderabad"
+model = "Bajaj Dominar 400, Standard - TFT"
+fuel = "petrol"
+engine_cc = 349.13
+ex_showroom_inr = 213757
+expected_road_tax_inr = 38476     # 18% slab (above 2,00,000)
+observed_rto_inr = 39976
+observed_insurance_inr = 12411
+source_url = "https://www.bikewale.com/bajaj-bikes/dominar-400/price-in-hyderabad/"
+retrieved_on = 2026-12-06
+
+[[examples]]
+id = "W09"
+city = "hyderabad"
+model = "Royal Enfield Himalayan 450, Base"
+fuel = "petrol"
+engine_cc = 451.65
+ex_showroom_inr = 308029
+expected_road_tax_inr = 55445     # 18% slab
+observed_rto_inr = 59975
+observed_insurance_inr = 29000
+source_url = "https://www.bikewale.com/royalenfield-bikes/himalayan-450/price-in-hyderabad/"
+retrieved_on = 2026-12-06
+
+[[examples]]
+id = "W10"
+city = "hyderabad"
+model = "Ather Rizta, S - 2.9 kWh - Mono"
+fuel = "electric"
+ex_showroom_inr = 122891
+expected_road_tax_inr = 0         # EV exempt until 2026-12-31
+observed_rto_inr = 3650
+observed_insurance_inr = 6960
+source_url = "https://www.bikewale.com/ather-bikes/rizta/price-in-hyderabad/"
+retrieved_on = 2026-10-18

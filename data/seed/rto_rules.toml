@@ -1,0 +1,138 @@
+# Road tax, registration and insurance rules for new private two-wheelers.
+# Read by ingest/rto_rules.py. Every rule has a source; see data/seed/RTO_NOTES.md.
+# Amounts in INR. Rates are fractions of the ex-showroom price (0.11 = 11%).
+
+[meta]
+retrieved_on = 2026-12-06
+rounding = "half_up_to_rupee"  # observed: 79,058 x 10% = 7,905.8 -> 7,906 on dealer breakups
+
+# ---------------------------------------------------------------------------
+[states.maharashtra]
+name = "Maharashtra"
+cities = ["pune"]
+law = "Maharashtra Motor Vehicles Tax Act, 1958"
+# Petrol two-wheelers (individual owner): one-time tax by engine capacity.
+petrol_basis = "engine_cc"
+minimum_tax_inr = 1500
+official_source_found = false
+sources = [
+  "https://www.policybazaar.com/rto/road-tax/maharashtra/",
+  "https://www.sbigeneral.in/blog/motor-insurance/rto/road-tax-in-maharashtra",
+  "https://www.icicilombard.com/motor-insurance/two-wheeler-insurance/rto/blogs/bike-road-tax-in-maharashtra",
+]
+note = "Official schedule not located on transport.maharashtra.gov.in; rates agree across secondary sources and reconcile exactly with 2026 dealer breakups (see worked examples)."
+
+[[states.maharashtra.petrol_slabs]]
+max_cc = 99.999
+rate = 0.10
+
+[[states.maharashtra.petrol_slabs]]
+min_cc = 100
+max_cc = 299.999
+rate = 0.11
+
+[[states.maharashtra.petrol_slabs]]
+min_cc = 300
+rate = 0.12
+
+[states.maharashtra.electric]
+road_tax_exempt = true
+registration_fee_exempt = true
+valid_from = 2025-04-01
+valid_to = 2030-03-31
+sources = [
+  "https://www.grantthornton.in/link/0da528e13eec4b37abd4dde892a891cc.aspx",
+  "https://evreporter.com/maharashtra-electric-vehicle-policy-2025/",
+]
+note = "Maharashtra EV Policy 2025: 100% motor vehicle tax exemption and registration fee waiver for EVs registered during the policy period."
+
+[states.maharashtra.observed_fees]
+# Registration, HSRP, smart card etc. are not published as one figure; these are
+# the RTO-line remainders seen on Pune dealer breakups (RTO line - road tax).
+petrol_typical_inr = 1500
+electric_typical_inr = 270
+note = "Bajaj Pune pages show ~855 instead of 1,500; treat as dealer-dependent."
+
+# ---------------------------------------------------------------------------
+[states.telangana]
+name = "Telangana"
+cities = ["hyderabad"]
+law = "Telangana Motor Vehicles Taxation Act, 1963 (Third Schedule as amended by G.O.Ms.No. 53, 13-08-2025)"
+petrol_basis = "ex_showroom"
+official_source_found = true
+sources = ["https://transport.telangana.gov.in/pdf_uploads/2025TRB_MS53.PDF"]
+note = "Life tax at registration, effective 14-08-2025. GO wording: 'below Rs.50,000', 'Rs.50,000 to Rs.1 Lakh', 'Rs.1 Lakh to 2 Lakh', 'above Rs.2 Lakh'. Exact-boundary prices (e.g. exactly 1,00,000) are ambiguous; we use the lower slab."
+
+[[states.telangana.price_slabs]]
+max_inr = 49999
+rate = 0.09
+
+[[states.telangana.price_slabs]]
+min_inr = 50000
+max_inr = 100000
+rate = 0.12
+
+[[states.telangana.price_slabs]]
+min_inr = 100001
+max_inr = 200000
+rate = 0.15
+
+[[states.telangana.price_slabs]]
+min_inr = 200001
+rate = 0.18
+
+[states.telangana.road_safety_cess]
+amount_inr = 2000
+valid_from = 2026-03-01
+sources = [
+  "https://prsindia.org/files/bills_acts/bills_states/telangana/2026/Bill5of2026TG.pdf",
+  "https://thesouthfirst.com/telangana/telangana-to-levy-one-time-road-safety-cess-on-new-vehicles-from-1-march/",
+]
+note = "One-time cess on new two-wheeler registrations (TG MVT Amendment Act 2026, commenced 01-03-2026 by G.O. No. 10 dated 25-02-2026). Dealers show it inside the RTO line or as a separate 'Safety Cess' line."
+
+[states.telangana.electric]
+road_tax_exempt = true
+registration_fee_exempt = true
+valid_from = 2024-11-18
+valid_to = 2026-12-31
+sources = [
+  "https://www.autocarpro.in/news/telangana-announces-100-exemption-on-road-tax-registration-fees-for-evs-pti--123575",
+  "https://www.autocarindia.com/industry/telangana-waives-ev-road-tax-registration-fee-433569",
+]
+note = "EXPIRES 2026-12-31. Reports in 2026 say the state is weighing an extension; re-check before January 2027. Hyderabad EV breakups still show an RTO line of ~3,650 (unexplained; possibly cess and fees)."
+
+[states.telangana.observed_fees]
+petrol_typical_inr = 1500
+electric_typical_inr = 3650
+note = "RTO-line remainders on Hyderabad breakups range 1,500-4,530 depending on whether the 2,000 cess is inside the line."
+
+# ---------------------------------------------------------------------------
+[insurance]
+note = "New two-wheelers must carry a 5-year third-party (TP) policy bought upfront. Comprehensive quotes on dealer pages add own-damage cover and vary by insurer (observed 5,985-29,000 across the 40 seed models)."
+upcoming_change = "IRDAI Circular IRDAI/CIR/MOT/10/2026 (2 Nov 2026): four-part two-wheeler policy structure for policies issued from 15 Dec 2026."
+sources = [
+  "https://bikewale.com/news/twowheeler-insurance-gets-expensive-from-today",
+  "https://www.paybima.com/blog/bike-insurance/bike-or-two-wheeler-third-party-insurance",
+  "https://www.policybazaar.com/motor-insurance/two-wheeler-insurance/news/irdai-introduces-four-layer-two-wheeler-insurance-structure/",
+]
+
+[[insurance.third_party_5yr_petrol]]
+max_cc = 75
+premium_inr = 2901
+
+[[insurance.third_party_5yr_petrol]]
+min_cc = 75.001
+max_cc = 150
+premium_inr = 3851
+
+[[insurance.third_party_5yr_petrol]]
+min_cc = 150.001
+max_cc = 350
+premium_inr = 7365
+
+[[insurance.third_party_5yr_petrol]]
+min_cc = 350.001
+premium_inr = 15117
+
+# Electric two-wheeler TP premiums are set by motor kW bands; not yet sourced.
+# TODO(#31): add kW bands from an IRDAI notification before using them.

@@ -20,5 +20,5 @@ Every document or dataset must have a row here **before** it enters the corpus. 
 ## Government sources (RTO, road tax)
 | licence_id | State | Source page | Retrieved on | Notes |
 |---|---|---|---|---|
-| G001 | Maharashtra | | | |
-| G002 | Telangana | | | |
+| G001 | Maharashtra | Official schedule not found; slabs from policybazaar.com, sbigeneral.in, icicilombard.com (RTO pages), EV policy via grantthornton.in summary | 2026-12-06 | Replace with the official notification when found; see `data/seed/RTO_NOTES.md` |
+| G002 | Telangana | https://transport.telangana.gov.in/pdf_uploads/2025TRB_MS53.PDF (G.O.Ms.No. 53); road safety cess: prsindia.org Bill 5 of 2026 | 2026-12-06 | Official GO. EV exemption ends 2026-12-31 |
