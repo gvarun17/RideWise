@@ -6,8 +6,8 @@ Postgres 16 with pgvector. Migrations with Alembic. `tenant_id NULL` means publi
 | Table | Key columns |
 |---|---|
 | `brands` | id, name, country |
-| `models` | id, brand_id, name, variant, segment (commuter, scooter, sport, cruiser, adventure, ev), fuel (petrol, electric), engine_cc, power_ps, torque_nm, kerb_weight_kg, seat_height_mm, tank_l, battery_kwh, claimed_range_km, claimed_mileage_kmpl, abs (none, single, dual), launched_on |
-| `prices` | id, model_id, city, ex_showroom_inr, source_document_id, valid_from, tenant_id |
+| `models` | id, brand_id, name, variant, segment (commuter, scooter, sport, roadster, cruiser, adventure), fuel (petrol, electric), engine_cc, power_bhp, torque_nm, kerb_weight_kg, seat_height_mm, tank_l, battery_kwh, claimed_range_km, motor_peak_kw, arai_mileage_kmpl, owner_mileage_kmpl, owner_range_km, braking (none, cbs, abs_single, abs_dual), spec_source_url, spec_retrieved_on |
+| `prices` | id, model_id, city, variant, ex_showroom_inr, rto_inr, insurance_inr, insurance_type, other_inr, on_road_inr, source_url, retrieved_on, source_document_id, tenant_id |
 | `rto_rules` | id, state, city, fuel, road_tax_rule (json), registration_fee_inr, source_document_id, valid_from |
 | `insurance_estimates` | id, segment, engine_cc_band, first_year_inr, source_document_id |
 

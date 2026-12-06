@@ -1,0 +1,81 @@
+model_id,city,variant,ex_showroom_inr,rto_inr,insurance_inr,insurance_type,other_inr,on_road_inr,source_url,retrieved_on,notes
+honda-shine-125,pune,Drum,84429,10787,7507,comprehensive,0,102723,https://www.bikewale.com/honda-bikes/shine/price-in-pune/,2026-12-06,
+honda-shine-125,hyderabad,Drum,84246,13410,7298,comprehensive,3686,108640,https://www.bikewale.com/honda-bikes/shine/price-in-hyderabad/,2026-12-06,"Other: TR 1000, other 1000, handling 995, extended warranty 691"
+honda-shine-100,pune,Standard,65640,8064,7349,comprehensive,0,81053,https://www.bikewale.com/honda-bikes/shine-100/price-in-pune/,2026-12-06,
+honda-shine-100,hyderabad,Standard,67200,11295,7054,comprehensive,1000,86549,https://www.bikewale.com/honda-bikes/shine-100/price-in-hyderabad/,2026-10-21,Other: TR 1000
+honda-sp-125,pune,Drum,91048,11515,7348,comprehensive,0,109911,https://www.bikewale.com/honda-bikes/sp-125/price-in-pune/,2026-10-08,
+honda-sp-125,hyderabad,Drum,90501,14215,7623,comprehensive,1000,113339,https://www.bikewale.com/honda-bikes/sp-125/price-in-hyderabad/,2026-10-23,Other: TR 1000
+honda-activa-110,pune,Standard,78301,10113,6100,comprehensive,0,94514,https://www.bikewale.com/honda-bikes/activa-6g/price-in-pune/,2026-10-27,
+honda-activa-110,hyderabad,Standard,78743,12735,6954,comprehensive,1000,99432,https://www.bikewale.com/honda-bikes/activa-6g/price-in-hyderabad/,2026-10-18,Other: TR 1000
+honda-unicorn,pune,Standard,115554,14211,12049,comprehensive,0,141814,https://www.bikewale.com/honda-bikes/unicorn/price-in-pune/,2026-12-06,
+honda-unicorn,hyderabad,Standard,114545,20655,12436,comprehensive,1000,148636,https://www.bikewale.com/honda-bikes/unicorn/price-in-hyderabad/,2026-10-21,Other: TR 1000
+honda-hness-cb350,pune,STD,195200,24924,12857,comprehensive,0,232981,https://www.bikewale.com/honda-bikes/hness-cb350/price-in-pune/,2026-12-06,
+honda-hness-cb350,hyderabad,STD,195200,30780,12856,comprehensive,0,238836,https://www.bikewale.com/honda-bikes/hness-cb350/price-in-hyderabad/,2026-12-06,
+hero-splendor-plus,pune,Drum Brake - OBD 2B,79058,9406,7518,comprehensive,0,95982,https://www.bikewale.com/hero-bikes/splendor-plus/price-in-pune/,2026-12-06,
+hero-splendor-plus,hyderabad,Drum Brake - OBD 2B,78956,10975,6902,comprehensive,6274,103107,https://www.bikewale.com/hero-bikes/splendor-plus/price-in-hyderabad/,2026-12-06,"Other: safety cess 3275, standard accessories 2700, Good Life 299"
+hero-hf-deluxe,pune,HF 100 - Drum Kick Alloy - OBD 2B,57819,7282,5985,comprehensive,2299,73385,https://www.bikewale.com/hero-bikes/hf-deluxe/price-in-pune/,2026-12-06,"Other: handling 1500, HPA 500, Good Life 299"
+hero-hf-deluxe,hyderabad,HF 100 - Drum Kick Alloy - OBD 2B,61589,8891,6976,comprehensive,0,77456,https://www.bikewale.com/hero-bikes/hf-deluxe/price-in-hyderabad/,2026-10-21,
+hero-glamour,pune,Drum Brake - OBD 2B,86346,10998,7319,comprehensive,0,104663,https://www.bikewale.com/hero-bikes/glamour/price-in-pune/,2026-12-06,
+hero-glamour,hyderabad,Drum Brake - OBD 2B,84403,11628,7130,comprehensive,6859,110020,https://www.bikewale.com/hero-bikes/glamour/price-in-hyderabad/,2026-10-21,"Other: standard accessories 3275, safety cess 2000, TR and PR 885, RSA 400, Good Life 299"
+hero-xtreme-125r,pune,IBS - OBD 2B,91100,11521,6934,comprehensive,0,109555,https://www.bikewale.com/hero-bikes/xtreme-125r/price-in-pune/,2026-12-06,
+hero-xtreme-125r,hyderabad,IBS - OBD 2B,93000,12660,7887,comprehensive,0,113547,https://www.bikewale.com/hero-bikes/xtreme-125r/price-in-hyderabad/,2026-10-21,
+hero-xpulse-200-4v,pune,Standard,149826,17981,12300,comprehensive,0,180107,https://www.bikewale.com/hero-bikes/xpulse-200-4v/price-in-pune/,2026-12-06,
+hero-xpulse-200-4v,hyderabad,Standard,149723,23958,12300,comprehensive,5384,191365,https://www.bikewale.com/hero-bikes/xpulse-200-4v/price-in-hyderabad/,2026-10-21,"Other: safety cess 2000, standard accessories 1800, TR and PR 885, RSA 400, Good Life 299"
+tvs-jupiter,pune,Drum - OBD 2B,76950,9964,7326,comprehensive,1147,95387,https://www.bikewale.com/tvs-bikes/jupiter/price-in-pune/,2026-12-06,Other: standard accessories 1147
+tvs-jupiter,hyderabad,Drum - OBD 2B,77175,10761,5964,comprehensive,0,93900,https://www.bikewale.com/tvs-bikes/jupiter/price-in-hyderabad/,2026-09-19,
+tvs-raider-125,pune,Drum,83960,10321,8334,zero_dep,1850,104465,https://www.bikewale.com/tvs-bikes/raider-125/price-in-pune/,2026-10-01,"RTO line is 'RTO and Other Charges'. Other: other charges 1000, standard accessories 850"
+tvs-raider-125,hyderabad,Drum,87750,10941,7763,comprehensive,7573,114027,https://www.bikewale.com/tvs-bikes/raider-125/price-in-hyderabad/,2026-12-06,"Other: TR and PR 3420, other charges 3417, standard accessories 736"
+tvs-apache-rtr-160-4v,pune,Single Disc ABS,115852,12744,12627,comprehensive,2838,144061,https://www.bikewale.com/tvs-bikes/apache-rtr-160-4v/price-in-pune/,2026-10-01,"RTO line is 'RTO and Other Charges'. Other: incidental 1000, other 925, standard accessories 913"
+tvs-apache-rtr-160-4v,hyderabad,Single Disc ABS,115852,18878,12328,comprehensive,0,147058,https://www.bikewale.com/tvs-bikes/apache-rtr-160-4v/price-in-hyderabad/,2026-12-06,
+tvs-ntorq-125,pune,Disc,86350,10589,8246,zero_dep,1918,107103,https://www.bikewale.com/tvs-bikes/ntorq-125/price-in-pune/,2026-10-10,"RTO line is 'RTO and Other Charges'. Other: other 1000, standard accessories 918"
+tvs-ntorq-125,hyderabad,Disc,90650,12378,7830,comprehensive,7001,117859,https://www.bikewale.com/tvs-bikes/ntorq-125/price-in-hyderabad/,2026-10-21,"Other: other 3436, standard accessories 2065, logistic 1500"
+tvs-iqube,pune,2.3 kWh,118087,1178,6558,comprehensive,-6500,119323,https://www.bikewale.com/tvs-bikes/iqube/price-in-pune/,2026-10-22,"Other: PM E-Drive subsidy -5000, cash discount -1500"
+tvs-iqube,hyderabad,2.3 kWh,119072,4085,6577,comprehensive,-5000,124734,https://www.bikewale.com/tvs-bikes/iqube/price-in-hyderabad/,2026-10-07,Other: PM E-Drive subsidy -5000
+bajaj-pulsar-n160,pune,SD Single Seat - USD,117805,13818,11640,comprehensive,4000,147263,https://www.bikewale.com/bajaj-bikes/pulsar-n160/price-in-pune/,2026-10-01,"Other: helmet 1400, standard accessories 1300, logistic 1300"
+bajaj-pulsar-n160,hyderabad,SD Single Seat - USD,124537,20181,10618,comprehensive,0,155336,https://www.bikewale.com/bajaj-bikes/pulsar-n160/price-in-hyderabad/,2026-10-21,
+bajaj-pulsar-150,pune,SD Standard - Single Seat LCD,114956,13498,7123,comprehensive,4000,139577,https://www.bikewale.com/bajaj-bikes/pulsar-150/price-in-pune/,2026-10-02,"Other: helmet 1400, standard accessories 1300, logistic 1300"
+bajaj-pulsar-150,hyderabad,SD Standard - Single Seat LCD,115127,18769,7309,comprehensive,0,141205,https://www.bikewale.com/bajaj-bikes/pulsar-150/price-in-hyderabad/,2026-10-21,
+bajaj-platina-110,pune,Drum,77030,9973,7368,comprehensive,4000,98371,https://www.bikewale.com/bajaj-bikes/platina-110/price-in-pune/,2026-12-06,"Other: helmet 1400, standard accessories 1300, logistic 1300"
+bajaj-platina-110,hyderabad,Drum,75608,10573,6898,comprehensive,0,93079,https://www.bikewale.com/bajaj-bikes/platina-110/price-in-hyderabad/,2026-10-21,
+bajaj-dominar-400,pune,Standard,208270,26492,19721,comprehensive,0,254483,https://www.bikewale.com/bajaj-bikes/dominar-400/price-in-pune/,2026-12-06,Source copy date unknown
+bajaj-dominar-400,hyderabad,Standard - TFT,213757,39976,12411,comprehensive,0,266144,https://www.bikewale.com/bajaj-bikes/dominar-400/price-in-hyderabad/,2026-12-06,Variant label differs from Pune page
+bajaj-chetak,pune,3001,119270,570,6786,comprehensive,-3584,123042,https://www.bikewale.com/bajaj-bikes/chetak/price-in-pune/,2026-10-05,"RTO = RTO expense 300 + smart card 270. Other: PM E-Drive subsidy -5000, handling 1416"
+bajaj-chetak,hyderabad,3001,119270,2935,6570,comprehensive,-3702,125073,https://www.bikewale.com/bajaj-bikes/chetak/price-in-hyderabad/,2026-09-24,"RTO = RTO expense 2700 + smart card 235 (page FAQ conflicts). Other: PM E-Drive subsidy -5000, handling 1298"
+royal-enfield-classic-350,pune,Redditch,188934,24184,15639,zero_dep,5999,234756,https://www.bikewale.com/royalenfield-bikes/classic-350/price-in-pune/,2026-12-06,Other: other charges 5999
+royal-enfield-classic-350,hyderabad,Redditch,188934,32175,10811,comprehensive,0,231920,https://www.bikewale.com/royalenfield-bikes/classic-350/price-in-hyderabad/,2026-10-13,
+royal-enfield-hunter-350,pune,Base,137640,17905,14058,zero_dep,5999,175602,https://www.bikewale.com/royalenfield-bikes/hunter-350/price-in-pune/,2026-10-27,Other: other charges 5999
+royal-enfield-hunter-350,hyderabad,Base,137640,24324,14050,comprehensive,4149,180163,https://www.bikewale.com/royalenfield-bikes/hunter-350/price-in-hyderabad/,2026-12-06,"Other: extended warranty 3499, other 650"
+royal-enfield-bullet-350,pune,Military,166981,21496,14962,zero_dep,5999,209438,https://www.bikewale.com/royalenfield-bikes/bullet-350/price-in-pune/,2026-12-06,Other: other charges 5999
+royal-enfield-bullet-350,hyderabad,Military,166981,28772,10615,comprehensive,0,206368,https://www.bikewale.com/royalenfield-bikes/bullet-350/price-in-hyderabad/,2026-12-06,
+royal-enfield-meteor-350,pune,Fireball,199990,25079,10909,comprehensive,0,235978,https://www.bikewale.com/royalenfield-bikes/meteor-350/price-in-pune/,2026-09-10,
+royal-enfield-meteor-350,hyderabad,Fireball,199990,33988,16250,comprehensive,4149,254377,https://www.bikewale.com/royalenfield-bikes/meteor-350/price-in-hyderabad/,2026-09-13,"Other: extended warranty 3499, other 650"
+royal-enfield-himalayan-450,pune,Base,308029,38761,28734,zero_dep,7299,382823,https://www.bikewale.com/royalenfield-bikes/himalayan-450/price-in-pune/,2026-12-06,Other: other charges 7299
+royal-enfield-himalayan-450,hyderabad,Base,308029,59975,29000,comprehensive,5149,402153,https://www.bikewale.com/royalenfield-bikes/himalayan-450/price-in-hyderabad/,2026-12-06,"Other: extended warranty 4499, other 650"
+yamaha-fzs-fi-v4,pune,Standard - OBD 2B,132170,16039,8583,comprehensive,1839,158631,https://www.bikewale.com/yamaha-bikes/fzs-fi-v4/price-in-pune/,2026-12-06,"Other: extended warranty 777, other 649, RSA 413"
+yamaha-fzs-fi-v4,hyderabad,Standard,119845,22261,8632,comprehensive,5362,156100,https://www.bikewale.com/yamaha-bikes/fzs-fi-v4/price-in-hyderabad/,2026-10-21,"RTO line is 'RTO and Other Charges'. Ex-showroom much lower than Pune page; older copy. Other: extended warranty 2499, logistic 2000, other 863"
+yamaha-r15-v4,pune,Standard (Without Quickshifter),177740,21051,14572,comprehensive,1839,215202,https://www.bikewale.com/yamaha-bikes/r15-v4/price-in-pune/,2026-12-06,"Other: extended warranty 777, other 649, RSA 413"
+yamaha-r15-v4,hyderabad,Standard (Without Quickshifter),177150,30767,13391,comprehensive,5862,227170,https://www.bikewale.com/yamaha-bikes/r15-v4/price-in-hyderabad/,2026-12-06,"RTO line is 'RTO and Other Charges'. Other: logistic 2500, extended warranty 2499, other 863"
+yamaha-mt-15-v2,pune,Standard,167900,19969,14205,comprehensive,1839,203913,https://www.bikewale.com/yamaha-bikes/mt-15-v2/price-in-pune/,2026-12-06,"Other: extended warranty 777, other 649, RSA 413"
+yamaha-mt-15-v2,hyderabad,Standard,167910,26686,14009,comprehensive,5862,214467,https://www.bikewale.com/yamaha-bikes/mt-15-v2/price-in-hyderabad/,2026-12-06,"Other: logistic 2500, extended warranty 2499, other 863"
+yamaha-fascino-125,pune,Drum,80670,10374,6951,comprehensive,2167,100162,https://www.bikewale.com/yamaha-bikes/fascino-125/price-in-pune/,2026-10-10,"Other: other 1199, extended warranty 555, RSA 413"
+yamaha-fascino-125,hyderabad,Drum,81380,13858,7729,comprehensive,4162,107129,https://www.bikewale.com/yamaha-bikes/fascino-125/price-in-hyderabad/,2026-10-21,"RTO line is 'RTO and Other Charges'. Other: extended warranty 1799, logistic 1500, other 863"
+yamaha-aerox-155,pune,Standard,147820,17760,13703,comprehensive,2389,181672,https://www.bikewale.com/yamaha-bikes/aerox-155/price-in-pune/,2026-12-06,"Other: other 1199, extended warranty 777, RSA 413"
+yamaha-aerox-155,hyderabad,Standard,145530,26243,13691,comprehensive,5362,190826,https://www.bikewale.com/yamaha-bikes/aerox-155/price-in-hyderabad/,2026-10-21,"RTO line is 'RTO and Other Charges'. Other: extended warranty 2499, logistic 2000, other 863"
+suzuki-access-125,pune,Standard,83715,11308,8223,comprehensive,9857,113103,https://www.bikewale.com/suzuki-bikes/access-125/price-in-pune/,2026-09-26,"Other: standard accessories 5138, helmet 2110, other 1360, extended warranty 749, coating 500"
+suzuki-access-125,hyderabad,Standard,85187,12238,7800,comprehensive,13322,118547,https://www.bikewale.com/suzuki-bikes/access/price-in-hyderabad/,2026-12-06,"Source slug 'access' (the access-125 Hyderabad page shows the 2007-2016 model). Other: accessories 6300, extended warranty 1799, AMC 1549, TR 1245, facilitation 1000, other 580, hypothecation 500, RSA 349"
+suzuki-burgman-street-125,pune,Ride Connect Edition,106975,13267,6649,comprehensive,8570,135461,https://www.bikewale.com/suzuki-bikes/burgman-street-125/price-in-pune/,2026-12-06,"Other: standard accessories 8220, RSA 350"
+suzuki-burgman-street-125,hyderabad,Ride Connect Edition,107546,18049,8251,comprehensive,13032,146878,https://www.bikewale.com/suzuki-bikes/burgman-street-125/price-in-hyderabad/,2026-12-06,"Other: accessories 5800, extended warranty 1799, AMC 1549, TR 1455, facilitation 1000, other 580, hypothecation 500, RSA 349"
+suzuki-avenis-125,pune,Standard,93425,11777,6738,comprehensive,9857,121797,https://www.bikewale.com/suzuki-bikes/avenis-125/price-in-pune/,2026-12-06,"Other: standard accessories 5138, helmet 2110, other 1360, extended warranty 749, coating 500"
+suzuki-avenis-125,hyderabad,Standard,93994,13399,7964,comprehensive,12912,128269,https://www.bikewale.com/suzuki-bikes/avenis-125/price-in-hyderabad/,2026-12-06,"Other: accessories 5800, extended warranty 1799, AMC 1549, TR 1335, facilitation 1000, other 580, hypothecation 500, RSA 349"
+suzuki-gixxer,pune,Ride Connect Special Edition - OBD 2B,128412,15705,12147,comprehensive,4769,161033,https://www.bikewale.com/suzuki-bikes/gixxer/price-in-pune/,2026-10-02,"Other: helmet 2110, other 1360, extended warranty 799, coating 500"
+suzuki-gixxer,hyderabad,Ride Connect Special Edition - OBD 2B,128983,20847,12360,comprehensive,0,162190,https://www.bikewale.com/suzuki-bikes/gixxer/price-in-hyderabad/,2026-12-06,
+suzuki-gixxer-sf,pune,Ride Connect - OBD 2B,142260,18897,13998,comprehensive,4769,179924,https://www.bikewale.com/suzuki-bikes/gixxer-sf/price-in-pune/,2026-12-06,"Other: helmet 2110, other 1360, extended warranty 799, coating 500"
+suzuki-gixxer-sf,hyderabad,Ride Connect - OBD 2B,142831,23429,13607,comprehensive,9422,189289,https://www.bikewale.com/suzuki-bikes/gixxer-sf/price-in-hyderabad/,2026-12-06,"Other: extended warranty 1999, accessories 1900, AMC 1549, TR 1545, facilitation 1000, other 580, hypothecation 500, RSA 349"
+suzuki-v-strom-sx,pune,Standard - OBD 2B,204151,23957,12218,comprehensive,9166,249492,https://www.bikewale.com/suzuki-bikes/v-strom-sx/price-in-pune/,2026-12-06,"Other: standard accessories 8816, RSA 350"
+suzuki-v-strom-sx,hyderabad,Standard - OBD 2B,202919,38530,14749,comprehensive,7592,263790,https://www.bikewale.com/suzuki-bikes/v-strom-sx/price-in-hyderabad/,2026-09-13,"Other: extended warranty 2299, TR 1895, AMC 1549, facilitation 1000, hypothecation 500, RSA 349"
+ather-rizta,pune,S - 2.9 kWh - Mono,122759,270,6985,comprehensive,0,130014,https://www.bikewale.com/ather-bikes/rizta/price-in-pune/,2026-10-22,
+ather-rizta,hyderabad,S - 2.9 kWh - Mono,122891,3650,6960,comprehensive,0,133501,https://www.bikewale.com/ather-bikes/rizta/price-in-hyderabad/,2026-10-18,
+ather-450x,pune,Mono - 2.9 kWh,152257,270,7568,comprehensive,0,160095,https://www.bikewale.com/ather-bikes/450x/price-in-pune/,2026-10-05,
+ather-450x,hyderabad,Mono - 2.9 kWh,149891,3650,7542,comprehensive,0,161083,https://www.bikewale.com/ather-bikes/450x/price-in-hyderabad/,2026-09-24,
+ather-450s,pune,Mono - 2.9 kWh,129098,270,7231,comprehensive,0,136599,https://www.bikewale.com/ather-bikes/450s/price-in-pune/,2026-10-22,
+ather-450s,hyderabad,Mono - 2.9 kWh,136891,3650,7213,comprehensive,0,147754,https://www.bikewale.com/ather-bikes/450s/price-in-hyderabad/,2026-10-07,
