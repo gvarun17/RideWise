@@ -1,0 +1,41 @@
+model_id,brand,model,variant,segment,fuel,engine_cc,power_bhp,torque_nm,kerb_weight_kg,seat_height_mm,tank_l,battery_kwh,claimed_range_km,motor_peak_kw,arai_mileage_kmpl,owner_mileage_kmpl,owner_range_km,braking,spec_source_url,spec_retrieved_on,notes
+honda-shine-125,Honda,Shine 125,Drum,commuter,petrol,123.94,10.59,11,113,791,10.5,,,,,55,,cbs,https://www.bikewale.com/honda-bikes/shine/,2026-12-06,Torque from https://www.autocarindia.com/bikes/honda-bikes/shine (11 Nm @ 6000 rpm)
+honda-shine-100,Honda,Shine 100,Standard,commuter,petrol,98.98,7.28,8.05,99,786,9,,,,,65,,cbs,https://www.bikewale.com/honda-bikes/shine-100/,2026-10-10,Page summary also says 7.61 bhp; spec table value used
+honda-sp-125,Honda,SP 125,Drum,commuter,petrol,123.94,10.72,10.9,116,790,11,,,,,63,,cbs,https://www.bikewale.com/honda-bikes/sp-125/,2026-10-23,
+honda-activa-110,Honda,Activa 110 (Activa 6G),Standard,scooter,petrol,109.51,7.88,9.05,106,764,5.3,,,,,47,,cbs,https://www.bikewale.com/honda-bikes/activa-6g/,2026-10-26,
+honda-unicorn,Honda,Unicorn,Standard,commuter,petrol,162.71,13,14.58,139,798,13,,,,,50,,abs_single,https://www.bikewale.com/honda-bikes/unicorn/,2026-10-23,Page summary says 12.73 bhp / 14 Nm; spec table values used
+honda-hness-cb350,Honda,H'ness CB350,STD,cruiser,petrol,348.36,20.78,30,181,800,15,,,,,35,,abs_dual,https://www.bikewale.com/honda-bikes/hness-cb350/,2026-12-06,
+hero-splendor-plus,Hero,Splendor Plus,Drum Brake - OBD 2B,commuter,petrol,97.2,7.91,8.05,112,785,9.8,,,,,63,,cbs,https://www.bikewale.com/hero-bikes/splendor-plus/,2026-12-06,Hero calls its combined braking IBS
+hero-hf-deluxe,Hero,HF Deluxe,HF 100 - Drum Kick Alloy - OBD 2B,commuter,petrol,97.2,7.91,8.05,110,805,9.1,,,,,65,,cbs,https://www.bikewale.com/hero-bikes/hf-deluxe/,2026-12-06,Hero calls its combined braking IBS
+hero-glamour,Hero,Glamour,Drum Brake - OBD 2B,commuter,petrol,124.7,10.39,10.4,121.3,790,10,,,,65,55,,cbs,https://www.bikewale.com/hero-bikes/glamour/,2026-10-08,
+hero-xtreme-125r,Hero,Xtreme 125R,IBS - OBD 2B,commuter,petrol,124.7,11.4,10.5,136,794,10,,,,66,57,,cbs,https://www.bikewale.com/hero-bikes/xtreme-125r/,2026-12-06,
+hero-xpulse-200-4v,Hero,Xpulse 200 4V,Standard,adventure,petrol,199.6,18.9,17.35,159,825,13,,,,32.9,38,,abs_single,https://www.bikewale.com/hero-bikes/xpulse-200-4v/,2026-10-21,
+tvs-jupiter,TVS,Jupiter,Drum - OBD 2B,scooter,petrol,113.3,7.91,9.8,105,770,5.1,,,,53.84,49,,cbs,https://www.bikewale.com/tvs-bikes/jupiter/,2026-10-27,TVS calls its combined braking SBT
+tvs-raider-125,TVS,Raider 125,Drum,commuter,petrol,124.8,11.2,11.2,123,780,10,,,,56.7,56,,cbs,https://www.bikewale.com/tvs-bikes/raider-125/,2026-10-26,TVS calls its combined braking SBT
+tvs-apache-rtr-160-4v,TVS,Apache RTR 160 4V,Single Disc ABS,sport,petrol,159.7,17.31,14.73,144,800,12,,,,41.4,45,,abs_single,https://www.bikewale.com/tvs-bikes/apache-rtr-160-4v/,2026-10-21,
+tvs-ntorq-125,TVS,Ntorq 125,Disc,scooter,petrol,124.8,9.25,10.5,111,770,5.8,,,,48.5,43,,cbs,https://www.bikewale.com/tvs-bikes/ntorq-125/,2026-10-25,TVS calls its combined braking SBT
+tvs-iqube,TVS,iQube,2.3 kWh,scooter,electric,,,33,115,770,,2.3,114,3.68,,,95.5,cbs,https://www.bikewale.com/tvs-bikes/iqube/,2026-10-23,Range is the page's riding range; test standard not stated. Charging 0-80% 2.5 h; top speed 68 km/h
+bajaj-pulsar-n160,Bajaj,Pulsar N160,SD Single Seat - USD,sport,petrol,164.82,15.68,14.65,148,795,14,,,,51.6,47,,abs_single,https://www.bikewale.com/bajaj-bikes/pulsar-n160/,2026-10-23,
+bajaj-pulsar-150,Bajaj,Pulsar 150,SD Standard - Single Seat LCD,sport,petrol,149.5,14,14.1,,,,,,,,48.5,,abs_single,https://www.bikewale.com/bajaj-bikes/pulsar-150/,2026-10-20,Kerb weight/seat height/tank not shown for base variant (expert review mentions 141 kg); fill from brochure in #03
+bajaj-platina-110,Bajaj,Platina 110,Drum,commuter,petrol,115.45,8.48,9.81,119,807,11,,,,,70,,cbs,https://www.bikewale.com/bajaj-bikes/platina-110/,2026-10-27,
+bajaj-dominar-400,Bajaj,Dominar 400,Standard,sport,petrol,349.13,40.04,33.2,190,800,13,,,,,30,,abs_dual,https://www.bikewale.com/bajaj-bikes/dominar-400/,2026-10-26,VERIFY: source spec table shows 349.13 cc and 33.2 Nm while its summary says 34 Nm / 193 kg; confirm displacement against the official brochure (#03)
+bajaj-chetak,Bajaj,Chetak,3001,scooter,electric,,,,,775,,3,131,3.1,,,101,cbs,https://www.bikewale.com/bajaj-bikes/chetak/,2026-10-24,Range test standard not stated; page summary says 127 km; charging 0-80% 3.5 h; top speed 70 km/h
+royal-enfield-classic-350,Royal Enfield,Classic 350,Redditch,cruiser,petrol,349,20.2,27,195,805,13,,,,,35,,abs_single,https://www.bikewale.com/royalenfield-bikes/classic-350/,2026-10-25,
+royal-enfield-hunter-350,Royal Enfield,Hunter 350,Base,roadster,petrol,349.34,20.2,27,181,790,13,,,,36.2,35,,abs_single,https://www.bikewale.com/royalenfield-bikes/hunter-350/,2026-10-26,
+royal-enfield-bullet-350,Royal Enfield,Bullet 350,Military,cruiser,petrol,349,20.2,27,195,805,13,,,,,35,,abs_single,https://www.bikewale.com/royalenfield-bikes/bullet-350/,2026-12-06,
+royal-enfield-meteor-350,Royal Enfield,Meteor 350,Fireball,cruiser,petrol,349.34,20.2,27,191,765,15,,,,,32,,abs_dual,https://www.bikewale.com/royalenfield-bikes/meteor-350/,2026-10-24,
+royal-enfield-himalayan-450,Royal Enfield,Himalayan 450,Base,adventure,petrol,451.65,39.47,40,196,825,17,,,,29,30,,abs_dual,https://www.bikewale.com/royalenfield-bikes/himalayan-450/,2026-12-06,ABS is switchable
+yamaha-fzs-fi-v4,Yamaha,FZ-S Fi V4,Standard - OBD 2B,roadster,petrol,149,12.2,13.3,136,790,13,,,,60,50,,abs_single,https://www.bikewale.com/yamaha-bikes/fzs-fi-v4/,2026-10-21,
+yamaha-r15-v4,Yamaha,R15 V4,Standard (Without Quickshifter),sport,petrol,155,18.1,14.2,141,815,11,,,,,46,,abs_dual,https://www.bikewale.com/yamaha-bikes/r15-v4/,2026-12-06,
+yamaha-mt-15-v2,Yamaha,MT-15 V2,Standard,roadster,petrol,155,18.1,14.1,141,810,10,,,,,47,,abs_dual,https://www.bikewale.com/yamaha-bikes/mt-15-v2/,2026-12-06,
+yamaha-fascino-125,Yamaha,Fascino 125,Drum,scooter,petrol,125,8.04,10.3,99,780,5.2,,,,49,55,,cbs,https://www.bikewale.com/yamaha-bikes/fascino-125/,2026-10-25,Yamaha calls its combined braking UBS
+yamaha-aerox-155,Yamaha,Aerox 155,Standard,scooter,petrol,155,14.75,13.9,126,790,5.5,,,,40,40,,abs_single,https://www.bikewale.com/yamaha-bikes/aerox-155/,2026-10-25,Replaced Ray ZR 125 (its source page would not load)
+suzuki-access-125,Suzuki,Access 125,Standard,scooter,petrol,124,8.3,10.2,106,773,5.3,,,,,47,,cbs,https://www.bikewale.com/suzuki-bikes/access/,2026-12-06,
+suzuki-burgman-street-125,Suzuki,Burgman Street 125,Ride Connect Edition,scooter,petrol,124,8.31,10.2,114,775,5.5,,,,58.5,48,,cbs,https://www.bikewale.com/suzuki-bikes/burgman-street-125/,2026-10-26,
+suzuki-avenis-125,Suzuki,Avenis 125,Standard,scooter,petrol,124.3,8.58,10,106,780,5.2,,,,49.6,50,,cbs,https://www.bikewale.com/suzuki-bikes/avenis-125/,2026-12-06,
+suzuki-gixxer,Suzuki,Gixxer,Ride Connect Special Edition - OBD 2B,roadster,petrol,155,13.41,13.8,141,795,12,,,,,45,,abs_single,https://www.bikewale.com/suzuki-bikes/gixxer/,2026-10-23,
+suzuki-gixxer-sf,Suzuki,Gixxer SF,Ride Connect - OBD 2B,sport,petrol,155,13.4,13.8,148,795,12,,,,,45,,abs_single,https://www.bikewale.com/suzuki-bikes/gixxer-sf/,2026-10-26,
+suzuki-v-strom-sx,Suzuki,V-Strom SX,Standard - OBD 2B,adventure,petrol,249,26.1,22.2,167,835,12,,,,36,37,,abs_dual,https://www.bikewale.com/suzuki-bikes/v-strom-sx/,2026-10-25,
+ather-rizta,Ather,Rizta,S - 2.9 kWh - Mono,scooter,electric,,,22,125,780,,2.9,123,4.3,,,120,cbs,https://www.bikewale.com/ather-bikes/rizta/,2026-10-25,Range is the page's riding range; charging 0-80% 6 h; top speed 80 km/h
+ather-450x,Ather,450X,Mono - 2.9 kWh,scooter,electric,,,26,108,780,,2.9,126,6.4,,,111,cbs,https://www.bikewale.com/ather-bikes/450x/,2026-10-18,Range is the page's riding range; charging 0-80% 3 h; top speed 90 km/h
+ather-450s,Ather,450S,Mono - 2.9 kWh,scooter,electric,,,22,108,780,,2.9,115,5.4,,,102.5,cbs,https://www.bikewale.com/ather-bikes/450s/,2026-10-22,Range is the page's riding range; page gives conflicting charging times

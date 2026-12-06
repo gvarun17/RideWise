@@ -15,6 +15,6 @@
 ## Open decisions
 - [ ] Embedding model (issue #21 → ADR 0009)
 - [ ] Monthly ceilings: LLM API, AWS (set in [budget model](budget-cost-model.md))
-- [ ] Which 8 brands and 40 models (issue #02)
+- [x] Which 8 brands and 40 models (issue #02): Honda, Hero, TVS, Bajaj, Royal Enfield, Yamaha, Suzuki, Ather; list in `data/seed/catalogue.csv`
 - [ ] Self-hosted model for fallback (size that fits one GPU and gives acceptable answers)
 - [ ] Managed vs self-built RAG conclusion (issue #60 → ADR 0010)
