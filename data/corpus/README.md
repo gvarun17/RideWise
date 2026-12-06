@@ -14,19 +14,39 @@ The corpus is the set of official PDFs (brochures, owner's manuals, spec sheets)
 | `status` | `pending` → `downloaded` (set by `scan`), or `unavailable` (manufacturer doesn't publish it; say why in `notes`) |
 | `sha256` … `scanned` | Filled by `scan`. `scanned=y` means little extractable text (likely an image scan), so it needs the vision pipeline in Phase 5 |
 
-## How to add documents (by hand)
-1. Open the row's `source_url` in your browser. On a `portal` row, find the exact model and current variant.
-2. Read the site's terms. If they forbid personal reuse, set the row to `unavailable` with a note.
-3. Save the PDF to the row's `local_path` (create the folders).
-4. Run `uv run python -m scripts.corpus scan` to fill in the hash, pages and text density.
-5. If you used a different URL than the one listed, update `source_url`. If you add a document that isn't listed, add a row first. `scan` refuses unregistered PDFs.
-6. When all are in: `uv run python -m scripts.corpus check --min-docs 80`, then `dvc add data/raw && dvc push` (#06).
+## How to add documents
+Rows with `url_kind=direct` can be fetched by script; `portal` rows need a person to find the PDF link first ([ADR 0011](../../docs/03-technical/adr/0011-scripted-download-of-listed-pdfs.md)).
+
+**1. Download every direct link (script)**
+```bash
+uv run python -m scripts.corpus download --dry-run    # see what would be fetched
+uv run python -m scripts.corpus download              # fetch, then scan automatically
+uv run python -m scripts.corpus download --brand Hero # one brand only
+```
+The script skips files already on disk (`--force` re-downloads), checks robots.txt, waits 3 s between requests to the same site (`--delay`), refuses anything that isn't a real PDF, and saves atomically, so a failed download leaves nothing behind. Failures are listed at the end; the run exits with code 1 if any.
+
+**2. Turn portal rows into direct links (person)**
+Open the row's `source_url` (the brand's download page), find the exact model and current variant, copy the PDF's own URL into `source_url`, and change `url_kind` to `direct`. Then run `download` again. If the brand doesn't publish the document, set `status` to `unavailable` with a note. Don't use mirror sites.
+
+**3. Or save a file by hand**
+Save it to the row's `local_path`, then run `uv run python -m scripts.corpus scan`. If you add a document that isn't listed, add a row first; `scan` refuses unregistered PDFs.
+
+**4. Finish**
+Check each brand's terms once (note anything restrictive in its licence row), then run `uv run python -m scripts.corpus check --min-docs 80`, then `dvc add data/raw && dvc push` (#06).
 
 ```bash
 uv run python -m scripts.corpus status     # progress per brand
-uv run python -m scripts.corpus scan       # after downloading
+uv run python -m scripts.corpus scan       # after any manual download
 uv run python -m scripts.corpus check      # CI runs the test suite version of this
 ```
+
+**When `download` reports a failure**
+| Message | Meaning | What to do |
+|---|---|---|
+| `HTTP 403` / `HTTP 404` | Site blocks scripts, or the link moved | Open the link in a browser; save by hand or update `source_url` |
+| `not a PDF (content-type text/html)` | The link opens a web page, not the file | Find the real PDF link on that page |
+| `robots.txt ... disallows` | The site asks scripts not to fetch this path | Download it by hand in the browser, or mark it `unavailable` |
+| `ConnectTimeout` / `ConnectError` | Network or site down | Retry later |
 
 ## Known gaps (2026-12-06)
 - Yamaha: no official owner's-manual page found; check each model page.
