@@ -1,0 +1,6 @@
+offer_id,model_id,model,variant,discount_inr,description,valid_from,valid_to,source
+dealer-a-o1,honda-shine-100,Shine 100,Standard,1500,Festive offer,2026-12-02,2026-12-17,offers/offer_01.png
+dealer-a-o2,honda-sp-125,SP 125,Drum,1500,Year-end cash discount,2026-12-02,2026-12-12,offers/offer_02.png
+dealer-a-o3,honda-activa-110,Activa 110,Standard,2000,Exchange bonus,2026-12-02,2026-12-27,offers/offer_03.png
+dealer-a-o4,honda-hness-cb350,H'ness CB350,STD,1500,Low down payment offer,2026-12-06,2026-12-31,offers/offer_04.png
+dealer-a-o5,honda-shine-125,Shine 125,Disc,1500,Corporate offer,2026-12-03,2026-12-13,whatsapp_export.txt
