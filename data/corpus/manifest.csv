@@ -1,0 +1,82 @@
+doc_id,model_id,brand,doc_type,source_url,url_kind,local_path,licence_id,status,sha256,bytes,pages,chars_per_page,scanned,retrieved_on,notes
+honda-shine-125--brochure,honda-shine-125,Honda,brochure,https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/Brochure/Shine125-bruchure.pdf,direct,data/raw/honda/honda-shine-125/brochure.pdf,L010,pending,,,,,,,Honda's CDN (linked from honda2wheelersindia.com)
+honda-shine-125--owner_manual,honda-shine-125,Honda,owner_manual,https://www.honda2wheelersindia.com/,portal,data/raw/honda/honda-shine-125/owner_manual.pdf,L010,pending,,,,,,,
+honda-shine-100--brochure,honda-shine-100,Honda,brochure,https://www.honda2wheelersindia.com/,portal,data/raw/honda/honda-shine-100/brochure.pdf,L010,pending,,,,,,,
+honda-shine-100--owner_manual,honda-shine-100,Honda,owner_manual,https://www.honda2wheelersindia.com/,portal,data/raw/honda/honda-shine-100/owner_manual.pdf,L010,pending,,,,,,,
+honda-sp-125--brochure,honda-sp-125,Honda,brochure,https://www.honda2wheelersindia.com/,portal,data/raw/honda/honda-sp-125/brochure.pdf,L010,pending,,,,,,,
+honda-sp-125--owner_manual,honda-sp-125,Honda,owner_manual,https://www.honda2wheelersindia.com/,portal,data/raw/honda/honda-sp-125/owner_manual.pdf,L010,pending,,,,,,,
+honda-activa-110--brochure,honda-activa-110,Honda,brochure,https://honda2wheelersindia.com/assets/pdf/Activa110_obd2b_brochure.pdf,direct,data/raw/honda/honda-activa-110/brochure.pdf,L010,pending,,,,,,,
+honda-activa-110--owner_manual,honda-activa-110,Honda,owner_manual,https://honda2wheelersindia.com/assets/FAQ/MaintenanceSchedule/ec1929d8-7968-403e-a8eb-0a0345558b56Activa_English-_OM.pdf,direct,data/raw/honda/honda-activa-110/owner_manual.pdf,L010,pending,,,,,,,Check it is the current OBD2B Activa 110 edition
+honda-unicorn--brochure,honda-unicorn,Honda,brochure,https://www.honda2wheelersindia.com/,portal,data/raw/honda/honda-unicorn/brochure.pdf,L010,pending,,,,,,,
+honda-unicorn--owner_manual,honda-unicorn,Honda,owner_manual,https://www.honda2wheelersindia.com/,portal,data/raw/honda/honda-unicorn/owner_manual.pdf,L010,pending,,,,,,,
+honda-hness-cb350--brochure,honda-hness-cb350,Honda,brochure,https://www.honda2wheelersindia.com/,portal,data/raw/honda/honda-hness-cb350/brochure.pdf,L010,pending,,,,,,,
+honda-hness-cb350--owner_manual,honda-hness-cb350,Honda,owner_manual,https://www.honda2wheelersindia.com/,portal,data/raw/honda/honda-hness-cb350/owner_manual.pdf,L010,pending,,,,,,,
+hero-splendor-plus--brochure,hero-splendor-plus,Hero,brochure,https://www.heromotocorp.com/,portal,data/raw/hero/hero-splendor-plus/brochure.pdf,L011,pending,,,,,,,
+hero-splendor-plus--owner_manual,hero-splendor-plus,Hero,owner_manual,https://www.heromotocorp.com/content/dam/hero-aem-website/in/service-owner-manual/Splendor+_FI_(May_2022).pdf,direct,data/raw/hero/hero-splendor-plus/owner_manual.pdf,L011,pending,,,,,,,May 2022 edition; a newer base-model manual may exist (the Aug 2024 one is for Splendor+ XTEC)
+hero-hf-deluxe--brochure,hero-hf-deluxe,Hero,brochure,https://www.heromotocorp.com/,portal,data/raw/hero/hero-hf-deluxe/brochure.pdf,L011,pending,,,,,,,
+hero-hf-deluxe--owner_manual,hero-hf-deluxe,Hero,owner_manual,https://www.heromotocorp.com/content/dam/hero-aem-website/in/service-owner-manual/hf_deluxe_aug_2024.pdf,direct,data/raw/hero/hero-hf-deluxe/owner_manual.pdf,L011,pending,,,,,,,
+hero-glamour--brochure,hero-glamour,Hero,brochure,https://www.heromotocorp.com/,portal,data/raw/hero/hero-glamour/brochure.pdf,L011,pending,,,,,,,
+hero-glamour--owner_manual,hero-glamour,Hero,owner_manual,https://www.heromotocorp.com/,portal,data/raw/hero/hero-glamour/owner_manual.pdf,L011,pending,,,,,,,
+hero-xtreme-125r--brochure,hero-xtreme-125r,Hero,brochure,https://www.heromotocorp.com/,portal,data/raw/hero/hero-xtreme-125r/brochure.pdf,L011,pending,,,,,,,
+hero-xtreme-125r--owner_manual,hero-xtreme-125r,Hero,owner_manual,https://www.heromotocorp.com/,portal,data/raw/hero/hero-xtreme-125r/owner_manual.pdf,L011,pending,,,,,,,
+hero-xpulse-200-4v--brochure,hero-xpulse-200-4v,Hero,brochure,https://www.heromotocorp.com/,portal,data/raw/hero/hero-xpulse-200-4v/brochure.pdf,L011,pending,,,,,,,
+hero-xpulse-200-4v--owner_manual,hero-xpulse-200-4v,Hero,owner_manual,https://www.heromotocorp.com/en-in/uploads/bike/owner_manual/Xpulse%20200%204V%20(May%202023).pdf,direct,data/raw/hero/hero-xpulse-200-4v/owner_manual.pdf,L011,pending,,,,,,,
+tvs-jupiter--brochure,tvs-jupiter,TVS,brochure,https://www.tvsmotor.com/our-service/user-manual,portal,data/raw/tvs/tvs-jupiter/brochure.pdf,L012,pending,,,,,,,
+tvs-jupiter--owner_manual,tvs-jupiter,TVS,owner_manual,https://www.tvsmotor.com/our-service/user-manual,portal,data/raw/tvs/tvs-jupiter/owner_manual.pdf,L012,pending,,,,,,,
+tvs-raider-125--brochure,tvs-raider-125,TVS,brochure,https://www.tvsmotor.com/our-service/user-manual,portal,data/raw/tvs/tvs-raider-125/brochure.pdf,L012,pending,,,,,,,
+tvs-raider-125--owner_manual,tvs-raider-125,TVS,owner_manual,https://www.tvsmotor.com/our-service/user-manual,portal,data/raw/tvs/tvs-raider-125/owner_manual.pdf,L012,pending,,,,,,,
+tvs-apache-rtr-160-4v--brochure,tvs-apache-rtr-160-4v,TVS,brochure,https://www.tvsmotor.com/our-service/user-manual,portal,data/raw/tvs/tvs-apache-rtr-160-4v/brochure.pdf,L012,pending,,,,,,,
+tvs-apache-rtr-160-4v--owner_manual,tvs-apache-rtr-160-4v,TVS,owner_manual,https://www.tvsmotor.com/our-service/user-manual,portal,data/raw/tvs/tvs-apache-rtr-160-4v/owner_manual.pdf,L012,pending,,,,,,,
+tvs-ntorq-125--brochure,tvs-ntorq-125,TVS,brochure,https://www.tvsmotor.com/our-service/user-manual,portal,data/raw/tvs/tvs-ntorq-125/brochure.pdf,L012,pending,,,,,,,
+tvs-ntorq-125--owner_manual,tvs-ntorq-125,TVS,owner_manual,https://www.tvsmotor.com/our-service/user-manual,portal,data/raw/tvs/tvs-ntorq-125/owner_manual.pdf,L012,pending,,,,,,,
+tvs-iqube--brochure,tvs-iqube,TVS,brochure,https://www.tvsmotor.com/our-service/user-manual,portal,data/raw/tvs/tvs-iqube/brochure.pdf,L012,pending,,,,,,,
+tvs-iqube--owner_manual,tvs-iqube,TVS,owner_manual,https://www.tvsmotor.com/our-service/user-manual,portal,data/raw/tvs/tvs-iqube/owner_manual.pdf,L012,pending,,,,,,,
+bajaj-pulsar-n160--brochure,bajaj-pulsar-n160,Bajaj,brochure,https://www.bajajauto.com/service/owner-manual,portal,data/raw/bajaj/bajaj-pulsar-n160/brochure.pdf,L013,pending,,,,,,,
+bajaj-pulsar-n160--owner_manual,bajaj-pulsar-n160,Bajaj,owner_manual,https://cdn.bajajauto.com/assets/PulsarN160OM.pdf,direct,data/raw/bajaj/bajaj-pulsar-n160/owner_manual.pdf,L013,pending,,,,,,,Rev. 01 June 2022
+bajaj-pulsar-150--brochure,bajaj-pulsar-150,Bajaj,brochure,https://www.bajajauto.com/service/owner-manual,portal,data/raw/bajaj/bajaj-pulsar-150/brochure.pdf,L013,pending,,,,,,,
+bajaj-pulsar-150--owner_manual,bajaj-pulsar-150,Bajaj,owner_manual,https://www.bajajauto.com/pdf/Owner's-Manual-Pulsar-150-Single-Disc-Twin-Disc-BS-VI.pdf,direct,data/raw/bajaj/bajaj-pulsar-150/owner_manual.pdf,L013,pending,,,,,,,
+bajaj-platina-110--brochure,bajaj-platina-110,Bajaj,brochure,https://www.bajajauto.com/service/owner-manual,portal,data/raw/bajaj/bajaj-platina-110/brochure.pdf,L013,pending,,,,,,,
+bajaj-platina-110--owner_manual,bajaj-platina-110,Bajaj,owner_manual,https://www.bajajauto.com/service/owner-manual,portal,data/raw/bajaj/bajaj-platina-110/owner_manual.pdf,L013,pending,,,,,,,
+bajaj-dominar-400--brochure,bajaj-dominar-400,Bajaj,brochure,https://www.bajajauto.com/service/owner-manual,portal,data/raw/bajaj/bajaj-dominar-400/brochure.pdf,L013,pending,,,,,,,
+bajaj-dominar-400--owner_manual,bajaj-dominar-400,Bajaj,owner_manual,https://www.bajajauto.com/service/owner-manual,portal,data/raw/bajaj/bajaj-dominar-400/owner_manual.pdf,L013,pending,,,,,,,
+bajaj-chetak--brochure,bajaj-chetak,Bajaj,brochure,https://www.bajajauto.com/service/owner-manual,portal,data/raw/bajaj/bajaj-chetak/brochure.pdf,L013,pending,,,,,,,
+bajaj-chetak--owner_manual,bajaj-chetak,Bajaj,owner_manual,https://www.bajajauto.com/service/owner-manual,portal,data/raw/bajaj/bajaj-chetak/owner_manual.pdf,L013,pending,,,,,,,
+royal-enfield-classic-350--brochure,royal-enfield-classic-350,Royal Enfield,brochure,https://www.royalenfield.com/,portal,data/raw/royal-enfield/royal-enfield-classic-350/brochure.pdf,L014,pending,,,,,,,
+royal-enfield-classic-350--owner_manual,royal-enfield-classic-350,Royal Enfield,owner_manual,https://www.royalenfield.com/,portal,data/raw/royal-enfield/royal-enfield-classic-350/owner_manual.pdf,L014,pending,,,,,,,
+royal-enfield-hunter-350--brochure,royal-enfield-hunter-350,Royal Enfield,brochure,https://www.royalenfield.com/,portal,data/raw/royal-enfield/royal-enfield-hunter-350/brochure.pdf,L014,pending,,,,,,,
+royal-enfield-hunter-350--owner_manual,royal-enfield-hunter-350,Royal Enfield,owner_manual,https://www.royalenfield.com/,portal,data/raw/royal-enfield/royal-enfield-hunter-350/owner_manual.pdf,L014,pending,,,,,,,
+royal-enfield-bullet-350--brochure,royal-enfield-bullet-350,Royal Enfield,brochure,https://www.royalenfield.com/,portal,data/raw/royal-enfield/royal-enfield-bullet-350/brochure.pdf,L014,pending,,,,,,,
+royal-enfield-bullet-350--owner_manual,royal-enfield-bullet-350,Royal Enfield,owner_manual,https://www.royalenfield.com/,portal,data/raw/royal-enfield/royal-enfield-bullet-350/owner_manual.pdf,L014,pending,,,,,,,
+royal-enfield-meteor-350--brochure,royal-enfield-meteor-350,Royal Enfield,brochure,https://www.royalenfield.com/,portal,data/raw/royal-enfield/royal-enfield-meteor-350/brochure.pdf,L014,pending,,,,,,,
+royal-enfield-meteor-350--owner_manual,royal-enfield-meteor-350,Royal Enfield,owner_manual,https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-meteor-english.pdf,direct,data/raw/royal-enfield/royal-enfield-meteor-350/owner_manual.pdf,L014,pending,,,,,,,
+royal-enfield-himalayan-450--brochure,royal-enfield-himalayan-450,Royal Enfield,brochure,https://www.royalenfield.com/,portal,data/raw/royal-enfield/royal-enfield-himalayan-450/brochure.pdf,L014,pending,,,,,,,
+royal-enfield-himalayan-450--owner_manual,royal-enfield-himalayan-450,Royal Enfield,owner_manual,https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-new-himalayan-450-owners-manual-bs-six-english.pdf,direct,data/raw/royal-enfield/royal-enfield-himalayan-450/owner_manual.pdf,L014,pending,,,,,,,
+yamaha-fzs-fi-v4--brochure,yamaha-fzs-fi-v4,Yamaha,brochure,https://www.yamaha-motor-india.com/,portal,data/raw/yamaha/yamaha-fzs-fi-v4/brochure.pdf,L015,pending,,,,,,,Official owner's-manual page not located; look on the model page
+yamaha-fzs-fi-v4--owner_manual,yamaha-fzs-fi-v4,Yamaha,owner_manual,https://www.yamaha-motor-india.com/,portal,data/raw/yamaha/yamaha-fzs-fi-v4/owner_manual.pdf,L015,pending,,,,,,,Official owner's-manual page not located; look on the model page
+yamaha-r15-v4--brochure,yamaha-r15-v4,Yamaha,brochure,https://www.yamaha-motor-india.com/,portal,data/raw/yamaha/yamaha-r15-v4/brochure.pdf,L015,pending,,,,,,,Official owner's-manual page not located; look on the model page
+yamaha-r15-v4--owner_manual,yamaha-r15-v4,Yamaha,owner_manual,https://www.yamaha-motor-india.com/,portal,data/raw/yamaha/yamaha-r15-v4/owner_manual.pdf,L015,pending,,,,,,,Official owner's-manual page not located; look on the model page
+yamaha-mt-15-v2--brochure,yamaha-mt-15-v2,Yamaha,brochure,https://www.yamaha-motor-india.com/,portal,data/raw/yamaha/yamaha-mt-15-v2/brochure.pdf,L015,pending,,,,,,,Official owner's-manual page not located; look on the model page
+yamaha-mt-15-v2--owner_manual,yamaha-mt-15-v2,Yamaha,owner_manual,https://www.yamaha-motor-india.com/,portal,data/raw/yamaha/yamaha-mt-15-v2/owner_manual.pdf,L015,pending,,,,,,,Official owner's-manual page not located; look on the model page
+yamaha-fascino-125--brochure,yamaha-fascino-125,Yamaha,brochure,https://www.yamaha-motor-india.com/,portal,data/raw/yamaha/yamaha-fascino-125/brochure.pdf,L015,pending,,,,,,,Official owner's-manual page not located; look on the model page
+yamaha-fascino-125--owner_manual,yamaha-fascino-125,Yamaha,owner_manual,https://www.yamaha-motor-india.com/,portal,data/raw/yamaha/yamaha-fascino-125/owner_manual.pdf,L015,pending,,,,,,,Official owner's-manual page not located; look on the model page
+yamaha-aerox-155--brochure,yamaha-aerox-155,Yamaha,brochure,https://www.yamaha-motor-india.com/,portal,data/raw/yamaha/yamaha-aerox-155/brochure.pdf,L015,pending,,,,,,,Official owner's-manual page not located; look on the model page
+yamaha-aerox-155--owner_manual,yamaha-aerox-155,Yamaha,owner_manual,https://www.yamaha-motor-india.com/,portal,data/raw/yamaha/yamaha-aerox-155/owner_manual.pdf,L015,pending,,,,,,,Official owner's-manual page not located; look on the model page
+suzuki-access-125--brochure,suzuki-access-125,Suzuki,brochure,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-access-125/brochure.pdf,L016,pending,,,,,,,
+suzuki-access-125--owner_manual,suzuki-access-125,Suzuki,owner_manual,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-access-125/owner_manual.pdf,L016,pending,,,,,,,
+suzuki-burgman-street-125--brochure,suzuki-burgman-street-125,Suzuki,brochure,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-burgman-street-125/brochure.pdf,L016,pending,,,,,,,
+suzuki-burgman-street-125--owner_manual,suzuki-burgman-street-125,Suzuki,owner_manual,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-burgman-street-125/owner_manual.pdf,L016,pending,,,,,,,
+suzuki-avenis-125--brochure,suzuki-avenis-125,Suzuki,brochure,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-avenis-125/brochure.pdf,L016,pending,,,,,,,
+suzuki-avenis-125--owner_manual,suzuki-avenis-125,Suzuki,owner_manual,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-avenis-125/owner_manual.pdf,L016,pending,,,,,,,
+suzuki-gixxer--brochure,suzuki-gixxer,Suzuki,brochure,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-gixxer/brochure.pdf,L016,pending,,,,,,,
+suzuki-gixxer--owner_manual,suzuki-gixxer,Suzuki,owner_manual,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-gixxer/owner_manual.pdf,L016,pending,,,,,,,
+suzuki-gixxer-sf--brochure,suzuki-gixxer-sf,Suzuki,brochure,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-gixxer-sf/brochure.pdf,L016,pending,,,,,,,
+suzuki-gixxer-sf--owner_manual,suzuki-gixxer-sf,Suzuki,owner_manual,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-gixxer-sf/owner_manual.pdf,L016,pending,,,,,,,
+suzuki-v-strom-sx--brochure,suzuki-v-strom-sx,Suzuki,brochure,https://www.suzukimotorcycle.co.in/brochure/V-STROM_SX_FEB-25.pdf,direct,data/raw/suzuki/suzuki-v-strom-sx/brochure.pdf,L016,pending,,,,,,,Feb 2025 brochure
+suzuki-v-strom-sx--owner_manual,suzuki-v-strom-sx,Suzuki,owner_manual,https://www.suzukimotorcycle.co.in/,portal,data/raw/suzuki/suzuki-v-strom-sx/owner_manual.pdf,L016,pending,,,,,,,
+ather-rizta--brochure,ather-rizta,Ather,brochure,https://media.atherenergy.com/Ather-Rizta-Brochure.pdf,direct,data/raw/ather/ather-rizta/brochure.pdf,L017,pending,,,,,,,
+ather-rizta--owner_manual,ather-rizta,Ather,owner_manual,https://www.atherenergy.com/,portal,data/raw/ather/ather-rizta/owner_manual.pdf,L017,pending,,,,,,,
+ather-rizta--spec_sheet,ather-rizta,Ather,spec_sheet,https://media.atherenergy.com/Rizta_specifications.pdf,direct,data/raw/ather/ather-rizta/spec_sheet.pdf,L017,pending,,,,,,,Range figures are ARAI IDC per the sheet
+ather-450x--brochure,ather-450x,Ather,brochure,https://www.atherenergy.com/,portal,data/raw/ather/ather-450x/brochure.pdf,L017,pending,,,,,,,
+ather-450x--owner_manual,ather-450x,Ather,owner_manual,https://www.atherenergy.com/,portal,data/raw/ather/ather-450x/owner_manual.pdf,L017,pending,,,,,,,
+ather-450s--brochure,ather-450s,Ather,brochure,https://www.atherenergy.com/,portal,data/raw/ather/ather-450s/brochure.pdf,L017,pending,,,,,,,
+ather-450s--owner_manual,ather-450s,Ather,owner_manual,https://www.atherenergy.com/,portal,data/raw/ather/ather-450s/owner_manual.pdf,L017,pending,,,,,,,
