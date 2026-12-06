@@ -1,0 +1,11 @@
+{
+  "slug": "dealer-b",
+  "name": "Golconda Motors",
+  "city": "hyderabad",
+  "area": "Tolichowki, Hyderabad",
+  "brands": [
+    "TVS",
+    "Bajaj"
+  ],
+  "synthetic": true
+}

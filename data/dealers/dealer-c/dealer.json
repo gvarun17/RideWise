@@ -1,0 +1,11 @@
+{
+  "slug": "dealer-c",
+  "name": "Indrayani Moto Hub",
+  "city": "pune",
+  "area": "Moshi, Pimpri-Chinchwad",
+  "brands": [
+    "Yamaha",
+    "Suzuki"
+  ],
+  "synthetic": true
+}

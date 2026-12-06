@@ -1,0 +1,6 @@
+offer_id,model_id,model,variant,discount_inr,description,valid_from,valid_to,source
+dealer-c-o1,suzuki-gixxer,Suzuki Gixxer,Ride Connect,2000,Festive offer,2026-12-06,2026-12-21,offers/offer_01.png
+dealer-c-o2,yamaha-r15-v4,Yamaha R15 V4,Standard (Without Quickshifter),2000,Year-end cash discount,2026-12-02,2026-12-27,offers/offer_02.png
+dealer-c-o3,suzuki-access-125,Suzuki Access 125,Standard,2000,Corporate offer,2026-12-05,2026-12-20,offers/offer_03.png
+dealer-c-o4,yamaha-mt-15-v2,Yamaha MT-15 V2,Standard,1000,Year-end cash discount,2026-12-04,2027-01-03,offers/offer_04.png
+dealer-c-o5,suzuki-burgman-street-125,Suzuki Burgman Street 125,Ride Connect Edition,2000,Low down payment offer,2026-12-03,2026-12-18,whatsapp_export.txt
